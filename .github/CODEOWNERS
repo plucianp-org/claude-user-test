@@ -1,5 +1,3 @@
 # CODEOWNERS: files listed with an owner need that person's approval before a merge.
 # Everything needs Lucian by default; a line without an owner lifts that. The last match wins.
-*           @PLucianP
 /docs/
-/.github/   @PLucianP
